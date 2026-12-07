@@ -6,7 +6,7 @@ A responsive PHP + Bootstrap 5 homepage recreation based on the supplied ScaleUp
 1. Install XAMPP (or another PHP-enabled local server).
 2. Copy this folder into `htdocs`.
 3. Start Apache.
-4. Open `http://localhost/dr-sophia-replica/`.
+4. Open `http://localhost/upscale-project/`.
 
 ## Project structure
 - `header.php` — document head, top bar, navigation.
